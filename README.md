@@ -30,3 +30,23 @@ The repository contains the Phase 0 product foundation documents. It is not yet 
 - [Motion system](MOTION_SYSTEM.md)
 - [Implementation roadmap](IMPLEMENTATION_ROADMAP.md)
 - [Test strategy](TEST_STRATEGY.md)
+
+
+## Frontend prototype
+The first responsive frontend prototype is in `src/` and uses React, TypeScript and Vite.
+
+### Run locally
+```bash
+npm install
+npm run dev
+```
+
+### Production build
+```bash
+npm run build
+```
+
+### GitHub Pages
+A GitHub Actions workflow is included at `.github/workflows/deploy.yml`. In the repository, open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. Then check the Actions tab for the build result.
+
+The current UI is a design prototype. Sample opportunity cards are illustrative, the sign-in and contact links are placeholders, and no real accounts, job applications, messaging, verification or backend data are connected yet.
