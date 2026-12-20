@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react'
 import {
-  ArrowRight, ArrowUpRight, BriefcaseBusiness, Building2, Check,
-  ChevronDown, CircleHelp, Clock3, Compass, HardHat, Languages,
+  ArrowRight, ArrowUpRight, Building2, Check,
+  ChevronDown, CircleHelp, Compass, HardHat, Languages,
   MapPin, Menu, Search, ShieldCheck, Sparkles, Users, Wallet,
-  X, Zap, HeartHandshake, BadgeCheck, CalendarDays, SlidersHorizontal
+  X, Zap, HeartHandshake, BadgeCheck, CalendarDays
 } from 'lucide-react'
 
 type Language = 'en' | 'hi'
